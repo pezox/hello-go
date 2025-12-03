@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hello-go
+  namespace: hello-go-ns
+  labels:
+    app: hello-go
+spec:
+  type: LoadBalancer
+  selector:
+    app: hello-go
+  ports:
+    - port: 80
+      targetPort: 8080

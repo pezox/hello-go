@@ -30,3 +30,23 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Local Terraform state
+terraform.tfstate
+terraform.tfstate.backup
+
+# All other .tfstate files (e.g., env-specific)
+*.tfstate
+*.tfstate.*
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Terraform working directory
+.terraform/
+.terraform.lock.hcl
+
+# Sensitive variable files (if you use them)
+*.tfvars
+*.tfvars.json
